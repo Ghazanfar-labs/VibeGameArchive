@@ -1,0 +1,12 @@
+[
+  {"id":"action","name":"Action"},
+  {"id":"adventure","name":"Adventure"},
+  {"id":"racing","name":"Racing"},
+  {"id":"puzzle","name":"Puzzle"},
+  {"id":"platformer","name":"Platformer"},
+  {"id":"strategy","name":"Strategy"},
+  {"id":"simulation","name":"Simulation"},
+  {"id":"horror","name":"Horror"},
+  {"id":"rpg","name":"RPG"},
+  {"id":"other","name":"Other"}
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "swing-city",
+    "title": "Swing City",
+    "description": "A browser-based 2.5D swinging game set in a painted city at sunset. Explore the city, swing between buildings, climb walls, dive through streets, and take on a time-trial race.",
+    "categories": ["Action", "Adventure"],
+    "developerId": "jake-fitzgerald",
+    "aiTools": ["GPT-6.3 Astra (creator-stated)"],
+    "releaseDate": null,
+    "coverImage": null,
+    "screenshots": [],
+    "playUrl": "https://swing.earthtojake.com/",
+    "projectUrl": "https://github.com/earthtojake/2.5d",
+    "controls": "Keyboard controls are shown in the game's pause menu.",
+    "status": "playable",
+    "featured": true,
+    "dateAdded": "2026-12-14"
+  }
+]
