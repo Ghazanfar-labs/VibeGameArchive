@@ -9,18 +9,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="VibeGameArchive — Discover Games Made with AI">
 <meta property="og:description" content="Explore independent games, discover their creators, and play original AI-powered game experiences.">
-<meta property="og:image" content="assets/images/logo/logo.png">
+<meta property="og:image" content="shared/images/logo/logo.png">
 <link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/responsive.css">
+<link rel="icon" type="image/svg+xml" href="shared/icons/favicon.svg">
+<!-- Shared structure. The visual theme is added by shared/js/app.js from config/site.json -->
+<link rel="stylesheet" href="shared/css/base.css">
+<noscript><style>html:not(.theme-ready) body{visibility:visible!important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#app">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="#/" aria-label="VibeGameArchive home">
-      <img class="brand-logo" src="assets/images/logo/logo.png" alt="" width="40" height="40" data-logo>
+      <img class="brand-logo" src="shared/images/logo/logo.png" alt="" width="40" height="40" data-logo>
       <span class="brand-name">VibeGameArchive</span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
@@ -36,7 +37,7 @@
 <footer class="site-footer">
   <div class="wrap foot">
     <div>
-      <a class="brand" href="#/"><img class="brand-logo" src="assets/images/logo/logo.png" alt="" width="40" height="40" data-logo><span class="brand-name">VibeGameArchive</span></a>
+      <a class="brand" href="#/"><img class="brand-logo" src="shared/images/logo/logo.png" alt="" width="40" height="40" data-logo><span class="brand-name">VibeGameArchive</span></a>
       <p class="muted">A manually curated archive of games made with AI tools.</p>
     </div>
     <nav aria-label="Footer"><a href="#/">Home</a><a href="#/discover">Discover Games</a><a href="#/developers">Developers</a><a href="#/about">About</a></nav>
@@ -46,11 +47,16 @@
     <p>&copy; <span id="year"></span> VibeGameArchive.</p>
   </div>
 </footer>
-<noscript><p class="wrap state">VibeGameArchive needs JavaScript enabled to load the game archive.</p></noscript>
-<script src="assets/js/app.js"></script>
-<script src="assets/js/games.js"></script>
-<script src="assets/js/developers.js"></script>
-<script src="assets/js/game-details.js"></script>
+<noscript><p class="wrap">VibeGameArchive needs JavaScript enabled to load the game archive.</p></noscript>
+<script src="shared/js/app.js"></script>
+<script src="shared/js/game-loader.js"></script>
+<script src="shared/js/search.js"></script>
+<script src="shared/js/gallery.js"></script>
+<script src="shared/js/game-details.js"></script>
+<script src="shared/js/filters.js"></script>
+<script src="shared/js/developers.js"></script>
+<script src="shared/js/pages.js"></script>
+<script src="shared/js/navigation.js"></script>
 <script>VGA.start();</script>
 </body>
 </html>

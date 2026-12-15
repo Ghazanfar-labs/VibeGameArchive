@@ -1,0 +1,36 @@
+{
+  "id": "my-game-name",
+  "title": "My Game Name",
+  "description": "Write the full description here. Use only facts that are true.",
+  "shortDescription": "One short line shown on game cards (optional).",
+  "category": ["Action"],
+  "developer": {
+    "id": "developer-name",
+    "name": "Developer Name",
+    "bio": "",
+    "profileImage": null,
+    "website": null,
+    "github": null,
+    "x": null,
+    "otherLinks": []
+  },
+  "aiTools": [
+    {
+      "name": "AI Model Name",
+      "verified": true,
+      "note": "creator-stated",
+      "source": "https://example.com/where-the-creator-said-this"
+    }
+  ],
+  "releaseDate": null,
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp"
+  ],
+  "playUrl": "https://example.com/play",
+  "projectUrl": null,
+  "controls": null,
+  "status": "playable",
+  "featured": false,
+  "dateAdded": "2026-01-01"
+}
