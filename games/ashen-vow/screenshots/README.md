@@ -1,1 +1,1 @@
-Add only original or permission-cleared gameplay screenshots here. Update the screenshots array in game.json.
+Add creator-provided or permission-cleared gameplay screenshots here. List each filename in the `screenshots` array in `../game.json`.

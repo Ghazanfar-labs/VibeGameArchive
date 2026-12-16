@@ -1,20 +1,28 @@
 # Ashen Vow — VibeGameArchive entry
 
-Upload the `ashen-vow` folder inside the repository's root-level `games/` folder.
+## Upload location
+This folder belongs inside the repository's root-level `games/` folder:
 
-Expected path: `games/ashen-vow/game.json`
+`games/ashen-vow/`
 
-No cover image or gameplay screenshots are included because none were supplied with the link. Add authorized images later:
+## Verified listing details
+- Title: Ashen Vow
+- Categories: Action, Adventure
+- AI model: GPT-6.3 Astra (reported in the source article)
+- Original playable demo: https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow.html
+- Source article: https://evolink.ai/blog/gpt-6-3-astra-game
+- Release/article date: 2026-12-14
+- Individual game creator: not identified by the source article
+
+The developer field is deliberately labelled **Creator not credited**. The article's author credit (EvoLink Team Product Team) is not treated as proof that the publisher created the game.
+
+## Images
+No cover or screenshots are included in this upload. The source article contains images, but this package does not copy them. Add creator-provided or permission-cleared files later:
 - `cover.webp`
 - `screenshots/screenshot-01.webp`
 - `screenshots/screenshot-02.webp`
 
-Then update `coverImage` and `screenshots` in `game.json` using paths relative to this game folder.
+Then update `coverImage` and `screenshots` in `game.json`. Until then, the website should show its normal image placeholder.
 
-The individual developer is intentionally `null`: the source article identifies the EvoLink Product Team as the article author, not necessarily the game's individual creator.
-
-Sources:
-- Game: https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow.html
-- Article: https://evolink.ai/blog/gpt-6-3-astra-game
-
-Compatibility: this entry expects the catalog generator to accept `developer: null`, `coverImage: null`, an array of categories, and object-form controls.
+## Controls
+Controls are summarized from the source article. The source says to use a browser with WebGL 2 and rotate a phone to landscape for a wider view.
