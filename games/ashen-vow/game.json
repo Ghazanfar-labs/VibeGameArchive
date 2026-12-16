@@ -1,0 +1,50 @@
+{
+  "id": "ashen-vow",
+  "title": "Ashen Vow",
+  "description": "A third-person 3D shinobi action game set across the moonlit rooftops of Kirisame Castle. Grapple between rooftop perches, ring gold bells to gain vitality, then face Raizen, the Hollow Stag, in a two-phase boss fight.",
+  "category": [
+    "Action",
+    "3D",
+    "Boss Fight"
+  ],
+  "developer": null,
+  "aiTools": [
+    {
+      "name": "GPT-6.3 Astra",
+      "verified": true,
+      "source": "https://evolink.ai/blog/gpt-6-3-astra-game"
+    },
+    {
+      "name": "Three.js",
+      "verified": true,
+      "source": "https://evolink.ai/blog/gpt-6-3-astra-game"
+    }
+  ],
+  "releaseDate": "2026-12-14",
+  "coverImage": null,
+  "screenshots": [],
+  "playUrl": "https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow.html",
+  "projectUrl": "https://evolink.ai/blog/gpt-6-3-astra-game",
+  "controls": {
+    "movement": "WASD",
+    "look": "Mouse or arrow keys",
+    "jump": "Space",
+    "grapple": "E",
+    "attack": "J or left mouse button",
+    "deflect_guard": "K or right mouse button",
+    "dodge": "Shift",
+    "heal": "R",
+    "photo_mode": "P"
+  },
+  "status": "playable",
+  "featured": false,
+  "dateAdded": "2026-12-16",
+  "tags": [
+    "Shinobi",
+    "Grappling Hook",
+    "Sword Combat",
+    "Boss Fight",
+    "Three.js"
+  ],
+  "notes": "The original game is hosted by its publisher. VibeGameArchive only catalogs it. The individual game creator is not identified in the source article."
+}
