@@ -31,8 +31,12 @@
     }
   ],
   "releaseDate": "2026-12-14",
-  "coverImage": null,
-  "screenshots": [],
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
   "playUrl": "https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow.html",
   "projectUrl": "https://evolink.ai/blog/gpt-6-3-astra-game",
   "controls": "Use a browser with WebGL 2. Move with WASD; grapple with E; strike with J; tap K at the gold flash to deflect; dodge red sweeps with Shift; heal with R. Press P in midair for photo mode. On a phone, turn the device sideways for a wider view.",
