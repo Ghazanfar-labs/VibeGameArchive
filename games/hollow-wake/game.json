@@ -21,8 +21,12 @@
     }
   ],
   "releaseDate": "2026-12-16",
-  "coverImage": null,
-  "screenshots": [],
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
   "playUrl": "https://hollow-wake.tokengremlin.chatgpt.site/",
   "projectUrl": "https://foundplay.io/lists/ai-showcase-browser-games",
   "controls": "Keyboard controls (specific key mapping not verified).",
