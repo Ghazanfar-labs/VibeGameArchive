@@ -1,9 +1,0 @@
-{
-  "id": "monochrome-dark",
-  "name": "Monochrome Dark",
-  "version": "1.0.0",
-  "description": "Black, charcoal and white. Matches the black-and-white GA controller logo.",
-  "css": ["style.css", "responsive.css"],
-  "js": "theme.js",
-  "themeColor": "#0b0b0c"
-}
