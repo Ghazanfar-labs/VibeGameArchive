@@ -1,0 +1,40 @@
+{
+  "id": "strada-passo-sera",
+  "title": "STRADA — Passo Sera",
+  "shortDescription": "Drive 24 km from an alpine lake to the Italian coast — three cars, changing weather, time trials and racing in the browser.",
+  "description": "One continuous mountain road, 24 km (14.9 mi) from Lago di Sera to the lighthouse at Punta Stella, in six regions from lake road and forest to harbour, tunnels, a high pass and clifftop villages. Explore at your own pace with traffic and cruise control, run a timed point-to-point drive against a ghost, or race five other cars to the coast. The garage holds three Verona sports cars — Corsa 6S, Falco R and Strale 82 — with paint, wheels and trim saved per car. Weather changes along the route, tyres wear and can puncture, and body panels deform on contact. Creator Leon Lin (@LexnLin) is reported to have built the game in about 48 hours with GPT-6.3 Astra, Three.js and Blender; the code, original assets and Blender scenes are open source under the MIT license.",
+  "category": ["Racing", "Simulation"],
+  "developer": {
+    "id": "leon-lin",
+    "name": "Leon Lin (@LexnLin)",
+    "bio": "Independent creator of STRADA — Passo Sera; the game's code and original assets are open source under the MIT license.",
+    "profileImage": null,
+    "website": null,
+    "github": "https://github.com/Leonxlnx/Strada",
+    "x": null,
+    "otherLinks": [
+      {"label": "VibeGamer listing", "url": "https://vibegamer.io/game/strada-passo-sera"}
+    ]
+  },
+  "aiTools": [
+    {
+      "name": "GPT-6.3 Astra",
+      "verified": true,
+      "note": "creator-stated: built in about 48 hours, as reported from the creator's 13 Dec 2026 post",
+      "source": "https://browsergaming.com/games/strada/"
+    }
+  ],
+  "releaseDate": "2026-12-13",
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
+  "playUrl": "https://strada-passo-sera.lexn8.chatgpt.site/",
+  "projectUrl": "https://github.com/Leonxlnx/Strada",
+  "controls": "W / Up accelerate, S / Down brake and reverse, A D / Left Right steer, Space handbrake, C cycle camera views, R recover and repair, Esc pause/menu. Gamepad and touch steering also supported.",
+  "status": "playable",
+  "featured": false,
+  "dateAdded": "2026-12-20"
+}
