@@ -8,7 +8,8 @@
       "description": "A free, open-source platform fighter for chaotic 20-player free-for-all matches in the browser. Join a lobby and you are dropped into a brawl where bots fill empty seats, damage makes fighters fly farther, and the arena boundary closes in as the match goes on. Modes rotate between Last Fighter Standing, Timed Brawl and Stocks, with eight fighters, six stages, items and hazards. The creator discloses that development, including most of the code, is done by an AI agent (John) working on the owner's behalf; the code is open source under AGPL-3.0.",
       "categories": [
         "Action",
-        "Platformer"
+        "Platformer",
+        "Fighting"
       ],
       "developerId": "bash-entertainment",
       "aiTools": [
@@ -31,6 +32,12 @@
       "controls": "Desktop: A/D (or W/S) to move, Space to jump, F to attack, G for special, Left Shift to shield; M shows the move list. Gamepad supported. On phones, on-screen touch stick and buttons.",
       "status": "playable",
       "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": "free",
       "dateAdded": "2026-12-19"
     },
     {
@@ -39,7 +46,8 @@
       "shortDescription": "Scroll to move, your weapon fires on its own — a cavern shooter lined with today's real headlines.",
       "description": "A browser shooter you play by scrolling. Scroll or swipe to move deeper into a cavern while your weapon fires automatically, defeat monsters, collect health potions, and choose a weapon upgrade every 100 kills. Stone plaques on the walls carry that day's real New York Times headlines, and a wall of fire catches you if you stop scrolling for too long. Creator David Friedman says he built the game by vibe coding with GPT-5 after an earlier GPT-4 attempt failed.",
       "categories": [
-        "Action"
+        "Action",
+        "Shooter"
       ],
       "developerId": "david-friedman",
       "aiTools": [
@@ -62,6 +70,12 @@
       "controls": "Scroll (or swipe on mobile) to move deeper; your weapon fires automatically. Press P or tap the pause button to pause.",
       "status": "playable",
       "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
       "dateAdded": "2026-12-18"
     },
     {
@@ -94,6 +108,12 @@
       "controls": "Use a browser with WebGL 2. Move with WASD; grapple with E; strike with J; tap K at the gold flash to deflect; dodge red sweeps with Shift; heal with R. Press P in midair for photo mode. On a phone, turn the device sideways for a wider view.",
       "status": "playable",
       "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
       "dateAdded": "2026-12-16"
     },
     {
@@ -104,7 +124,8 @@
       "categories": [
         "Action",
         "Horror",
-        "Other"
+        "Sci-Fi",
+        "Survival"
       ],
       "developerId": "creator-not-credited",
       "aiTools": [
@@ -127,6 +148,12 @@
       "controls": "Keyboard controls (specific key mapping not verified).",
       "status": "playable",
       "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
       "dateAdded": "2026-12-16"
     },
     {
@@ -159,6 +186,12 @@
       "controls": "Keyboard controls are shown in the game's pause menu.",
       "status": "playable",
       "featured": true,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
       "dateAdded": "2026-12-14"
     }
   ],
@@ -166,6 +199,7 @@
     {
       "id": "bash-entertainment",
       "name": "Bash Entertainment",
+      "credited": true,
       "bio": "Open-source game project. Day-to-day development is done by an AI agent (John) working on the owner's behalf, as disclosed by the project.",
       "profileImage": null,
       "website": "https://bashfighter.com/",
@@ -181,6 +215,7 @@
     {
       "id": "uncredited-creator",
       "name": "Creator not credited",
+      "credited": false,
       "bio": "The source article does not identify an individual game creator. It is published by EvoLink Team Product Team; that publication credit is not being presented as the game's developer attribution.",
       "profileImage": null,
       "website": null,
@@ -196,6 +231,7 @@
     {
       "id": "creator-not-credited",
       "name": "Creator not credited",
+      "credited": false,
       "bio": "",
       "profileImage": null,
       "website": null,
@@ -206,6 +242,7 @@
     {
       "id": "david-friedman",
       "name": "David Friedman",
+      "credited": true,
       "bio": "Writer of the Ironic Sans newsletter.",
       "profileImage": null,
       "website": "https://ironicsans.ghost.io/doomscrolling-the-game/",
@@ -216,6 +253,7 @@
     {
       "id": "jake-fitzgerald",
       "name": "Jake Fitzgerald",
+      "credited": true,
       "bio": "",
       "profileImage": null,
       "website": "https://earthtojake.com/",

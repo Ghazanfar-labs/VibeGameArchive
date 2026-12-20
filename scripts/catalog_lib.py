@@ -17,8 +17,11 @@ RELEASE_RE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 STATUSES = ("playable", "project")
 GAME_KEYS = {"id", "title", "description", "shortDescription", "category", "categories", "developer",
              "aiTools", "releaseDate", "coverImage", "screenshots", "playUrl", "projectUrl",
-             "controls", "status", "featured", "dateAdded"}
-DEV_KEYS = {"id", "name", "bio", "profileImage", "website", "github", "x", "otherLinks"}
+             "controls", "status", "featured", "dateAdded", "tags", "players", "devices", "price", "hot", "popular"}
+DEV_KEYS = {"id", "name", "bio", "profileImage", "website", "github", "x", "otherLinks", "credited"}
+PLAYERS = ("single", "multiplayer", "both")
+DEVICES = ("desktop", "mobile", "tablet")
+PRICES = ("free", "paid", "freemium")
 AI_KEYS = {"name", "verified", "note", "source"}
 
 
@@ -176,6 +179,10 @@ def validate_game(rep, folder, gdir, categories):
             rep.error(folder, f'"developer.id" must be lowercase letters, numbers and dashes (got {did!r}).', 'Example: "jane-doe"')
         if not dname or not isinstance(dname, str):
             rep.error(folder, 'Required field "developer.name" is missing or empty.')
+        cred = dev.get("credited", True)
+        if not isinstance(cred, bool):
+            rep.error(folder, '"developer.credited" must be true or false (no quotes).')
+            cred = True
         other = []
         ol = dev.get("otherLinks") or []
         if not isinstance(ol, list):
@@ -189,7 +196,7 @@ def validate_game(rep, folder, gdir, categories):
             if u:
                 other.append({"label": _s(l["label"]), "url": u})
         bio = _s(dev.get("bio")) or ""
-        dev_out = {"id": did, "name": dname, "bio": bio if isinstance(bio, str) else "",
+        dev_out = {"id": did, "name": dname, "credited": cred, "bio": bio if isinstance(bio, str) else "",
                    "profileImage": check_image(rep, folder, gdir, "developer.profileImage", dev.get("profileImage")),
                    "website": check_url(rep, folder, "developer.website", dev.get("website")),
                    "github": check_url(rep, folder, "developer.github", dev.get("github")),
@@ -251,6 +258,48 @@ def validate_game(rep, folder, gdir, categories):
         rep.error(folder, '"controls" must be text or null.')
         ctl = None
 
+    tags, tags_in = [], raw.get("tags") or []
+    if not isinstance(tags_in, list):
+        rep.error(folder, '"tags" must be a list like ["3D", "Pixel Art"].')
+    else:
+        for t in tags_in:
+            t = _s(t)
+            if not isinstance(t, str) or not t or len(t) > 30:
+                rep.error(folder, f'each tag must be short text (30 letters at most), got {t!r}.')
+            elif t.lower() not in [x.lower() for x in tags]:
+                tags.append(t)
+        if len(tags) > 12:
+            rep.warn(folder, "only the first 12 tags are used.")
+            tags = tags[:12]
+    players = _s(raw.get("players")) or None
+    if players is not None and players not in PLAYERS:
+        rep.error(folder, f'"players" must be one of {", ".join(PLAYERS)} or null (got {players!r}).')
+        players = None
+    dev_in = raw.get("devices") or []
+    if isinstance(dev_in, str):
+        dev_in = [dev_in]
+    devices = []
+    if not isinstance(dev_in, list):
+        rep.error(folder, '"devices" must be a list like ["desktop", "mobile"].')
+    else:
+        for d in dev_in:
+            d = _s(d).lower() if isinstance(_s(d), str) else d
+            if d not in DEVICES:
+                rep.error(folder, f'"devices" can only contain {", ".join(DEVICES)} (got {d!r}).')
+            elif d not in devices:
+                devices.append(d)
+    price = _s(raw.get("price")) or None
+    if price is not None and price not in PRICES:
+        rep.error(folder, f'"price" must be one of {", ".join(PRICES)} or null (got {price!r}).')
+        price = None
+    flags = {}
+    for k in ("hot", "popular"):
+        v = raw.get(k, False)
+        if not isinstance(v, bool):
+            rep.error(folder, f'"{k}" must be true or false (no quotes).')
+            v = False
+        flags[k] = v
+
     cover = check_image(rep, folder, gdir, "coverImage", raw.get("coverImage"))
     shots_in = raw.get("screenshots") or []
     shots = []
@@ -269,7 +318,8 @@ def validate_game(rep, folder, gdir, categories):
              "developerId": dev_out["id"], "aiTools": tools_out, "releaseDate": rel,
              "coverImage": base + cover if cover else None, "screenshots": [base + s for s in shots],
              "playUrl": play, "projectUrl": proj, "controls": ctl, "status": status,
-             "featured": feat, "dateAdded": added}, dev_out, folder)
+             "featured": feat, "hot": flags["hot"], "popular": flags["popular"], "tags": tags, "players": players,
+             "devices": devices, "price": price, "dateAdded": added}, dev_out, folder)
 
 
 def merge_developers(rep, items):

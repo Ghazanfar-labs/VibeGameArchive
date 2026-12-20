@@ -118,7 +118,8 @@ background:repeating-linear-gradient(45deg,#18181a,#18181a 12px,#1c1c1e 12px,#1c
 .notice{border-left:3px solid #fff;padding:4px 0 4px 20px;margin:0 0 32px}
 
 /* discover */
-.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:14px;margin:28px 0 16px;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.filters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 16px;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.field-wide,.chips{grid-column:1/-1}
 .field{display:flex;flex-direction:column;gap:6px;font-size:.8rem;color:var(--mute);min-width:0}
 .field input,.field select{background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:var(--r);padding:10px 12px;font:inherit;font-size:.95rem;width:100%}
 .field input:focus,.field select:focus{outline:none;border-color:#fff}
@@ -158,3 +159,16 @@ background:repeating-linear-gradient(45deg,#18181a,#18181a 12px,#1c1c1e 12px,#1c
 .foot nav a:hover{color:var(--text)}
 .legal{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:.82rem;color:var(--mute)}
 .legal p{margin:0 0 6px}
+
+/* ---- Hot / Popular badges, quick-filter chips, recently played, empty categories ---- */
+.tag-hot{background:#fff;color:#000;border-color:#fff;font-weight:700}
+.tag-pop{background:var(--bg);color:#fff;border-color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:transparent;color:var(--text);border:1px solid var(--line2);border-radius:999px;padding:6px 16px;font:inherit;font-size:.9rem;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:#777}
+.chip[aria-pressed=true]{background:#fff;color:#000;border-color:#fff;font-weight:600}
+.sec-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.link-btn{background:none;border:0;padding:0;color:var(--mute);font:inherit;text-decoration:underline;cursor:pointer;white-space:nowrap}
+.link-btn:hover{color:var(--text)}
+.cat.is-empty{opacity:.5}
+.filter-note{margin:0 0 8px}

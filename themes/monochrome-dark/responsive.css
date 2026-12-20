@@ -2,7 +2,6 @@
   .grid,.devs{grid-template-columns:repeat(2,1fr)}
   .cats{grid-template-columns:repeat(3,1fr)}
   .filters{grid-template-columns:1fr 1fr}
-  .field-wide{grid-column:1/-1}
   .detail-grid{grid-template-columns:1fr;gap:28px}
   .detail-side{position:static;order:-1}
 }

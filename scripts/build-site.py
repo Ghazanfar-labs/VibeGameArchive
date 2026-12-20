@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalog_lib import ROOT, build_catalog
 from game_pages import generate_pages
 
-SKIP_NAMES = {"README.md", "game.json", ".gitkeep", ".DS_Store", "Thumbs.db"}
+SKIP_NAMES = {"README.md", "README.txt", "game.json", ".gitkeep", ".DS_Store", "Thumbs.db"}
 
 
 def copy_tree(src, dst):

@@ -130,7 +130,7 @@
   VGA.route = function () {
     var r = parse(), app = document.getElementById('app'), page = VGA.pages[r.name] || VGA.pages.notfound;
     app.textContent = '';
-    document.title = 'VibeGameArchive — Discover Games Made with AI';
+    document.title = 'VibeGameArchive — Discover Browser Games';
     page(app, r);
     VGA.nav.setActive(r.name === 'game' ? 'discover' : r.name === 'developer' ? 'developers' : r.name);
     VGA.nav.close();

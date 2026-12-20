@@ -31,7 +31,7 @@
 
   VGA.pages.developers = function (app) {
     VGA.setTitle('Developers');
-    var list = VGA.data.developers.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
+    var list = VGA.data.developers.filter(VGA.credited).sort(function (a, b) { return a.name.localeCompare(b.name); });
     app.appendChild(h('section', { class: 'wrap page' },
       h('h1', { text: 'Developers' }),
       h('p', { class: 'muted', text: 'The independent creators behind the games in the archive.' }),
@@ -40,7 +40,7 @@
 
   VGA.pages.developer = function (app, r) {
     var d = VGA.dev(r.id);
-    if (!d) return VGA.pages.notfound(app);
+    if (!VGA.credited(d)) return VGA.pages.notfound(app);
     VGA.setTitle(d.name);
     var games = VGA.games(function (g) { return g.developerId === d.id; }).sort(VGA.newest);
     app.appendChild(h('section', { class: 'wrap page' },

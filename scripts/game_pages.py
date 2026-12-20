@@ -38,18 +38,30 @@ def render_game(game, developer, theme):
     links = []
     for key, label, cls in (("playUrl", "Play Game", "btn"), ("projectUrl", "View Project", "btn btn-ghost")):
         if game[key]:
-            links.append(f'<a class="{cls}" href="{esc(game[key])}" target="_blank" rel="noopener noreferrer">{label}</a>')
+            play = f' data-play-id="{esc(game["id"])}"' if key == "playUrl" else ""
+            links.append(f'<a class="{cls}" href="{esc(game[key])}" target="_blank" rel="noopener noreferrer"{play}>{label}</a>')
+    labels = {"players": {"single": "Single-player", "multiplayer": "Multiplayer", "both": "Single-player & multiplayer"},
+              "devices": {"desktop": "Desktop", "mobile": "Mobile", "tablet": "Tablet"},
+              "price": {"free": "Free", "paid": "Paid", "freemium": "Free with paid extras"}}
     tools = ", ".join(t["name"] + (f' ({t["note"]})' if t["note"] else "") for t in game["aiTools"])
-    facts = [("AI model / tools", tools), ("Release date", game["releaseDate"]),
+    facts = [("Players", labels["players"].get(game.get("players"))),
+             ("Devices", ", ".join(labels["devices"][d] for d in game.get("devices", []))),
+             ("Price", labels["price"].get(game.get("price"))),
+             ("Tags", ", ".join(game.get("tags", []))),
+             ("AI model / tools", tools), ("Release date", game["releaseDate"]),
              ("Controls", game["controls"]), ("Added to archive", game["dateAdded"])]
     rows = "".join(f'<div class="row"><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in facts if v)
-    cats = "".join(f'<span class="tag">{esc(c)}</span>' for c in game["categories"])
-    creator = esc(developer["name"]) if developer else "Creator not credited"
-    dev_url = PREFIX + "#/developer/" + quote(game["developerId"])
+    badges = ('<span class="tag tag-hot">Hot</span>' if game.get("hot") else "") + \
+             ('<span class="tag tag-pop">Popular</span>' if game.get("popular") else "")
+    cats = badges + "".join(f'<span class="tag">{esc(c)}</span>' for c in game["categories"])
+    if developer and developer.get("credited", True):
+        creator = f'<a href="{esc(PREFIX + "#/developer/" + quote(game["developerId"]))}">{esc(developer["name"])}</a>'
+    else:
+        creator = f'<span>{esc(developer["name"]) if developer else "Creator not credited"}</span>'
     nav = "".join(f'<a href="{PREFIX}#/{route}">{label}</a>' for route, label in
                   (("", "Home"), ("discover", "Discover Games"), ("developers", "Developers"), ("about", "About")))
     return f'''<!doctype html>
-<html lang="en"><head>
+<html lang="en" class="theme-ready"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -75,15 +87,16 @@ def render_game(game, developer, theme):
 <a class="back" href="{PREFIX}#/discover">All games</a>
 <div class="detail-grid"><div class="detail-main">{media}{screenshots}</div>
 <aside class="detail-side"><div class="meta">{cats}</div><h1>{esc(game["title"])}</h1>
-<p class="by">by <a href="{esc(dev_url)}">{creator}</a></p>
+<p class="by">by {creator}</p>
 <div class="actions">{"".join(links)}</div>
 <p class="fine">VibeGameArchive links to the original game or project.</p></aside></div>
 <div class="detail-grid below"><div class="detail-main"><h2>About this game</h2>
 <p class="body">{esc(game["description"])}</p></div><dl class="facts">{rows}</dl></div>
 </article></main>
 <footer class="site-footer"><div class="wrap foot"><div><span class="brand-name">VibeGameArchive</span>
-<p class="muted">A manually curated archive of games made with AI tools.</p></div>
+<p class="muted">A manually curated archive of games you can play on the web.</p></div>
 <nav aria-label="Footer">{nav}</nav></div></footer>
+<script src="{PREFIX}shared/js/recent.js"></script>
 <script>document.querySelector('.nav-toggle').addEventListener('click', function () {{
 var open = document.querySelector('.site-header').classList.toggle('open');
 this.setAttribute('aria-expanded', String(open));

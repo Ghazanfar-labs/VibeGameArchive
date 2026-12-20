@@ -1,6 +1,6 @@
 # VibeGameArchive
 
-An independent, manually curated archive of games made with AI tools.
+An independent, manually curated archive of games you can play in your web browser. (Games made with AI tools are welcome, but AI is not required: it is just one optional detail on a game page.)
 It is a static website: HTML, CSS, JavaScript and JSON. There is no server and no database.
 
 **VibeGameArchive does not create, host or own the games it lists.** Every Play button opens the creator's original game or project page.
@@ -24,13 +24,13 @@ VibeGameArchive/
 │   └── monochrome-dark/    theme.json, style.css, responsive.css, theme.js, assets/, README.md
 ├── shared/                 code used by every theme
 │   ├── css/base.css        structure only (no colours)
-│   ├── js/                 app, game-loader, search, filters, gallery, developers, ...
+│   ├── js/                 app, game-loader, search, filters, gallery, developers, recent (recently played), ...
 │   ├── images/logo/        put logo.png here
 │   └── icons/
 ├── data/
 │   ├── categories.json     list of categories
 │   └── generated/games-index.json   AUTO-GENERATED catalog (do not edit)
-├── scripts/                validation + catalog generator (Python)
+├── scripts/                validation, catalog generator, static game pages + sitemap (Python)
 └── .github/workflows/deploy.yml     the automatic build and deploy
 ```
 
@@ -62,7 +62,8 @@ Everything about the developer goes inside the same `game.json` (`"developer": {
 If you add a second game by the same person, copy the SAME `developer.id`. The site recognises it and shows ONE profile listing both games. If the details differ between two games, the first game's details are used and the build prints a warning.
 Unknown things stay `null` / `""`. Hidden fields are simply not shown.
 
-## F. AI model information and sources
+## F. AI model information and sources (optional)
+AI is **optional**. Most games can simply use `"aiTools": []`. Fill this only if the game was made with AI tools and you can show where that was stated.
 ```json
 "aiTools": [
   { "name": "AI Model Name", "verified": true, "note": "creator-stated", "source": "https://link-to-where-they-said-it" }
@@ -88,7 +89,7 @@ GitHub Pages cannot look inside folders while a visitor browses, so the catalog 
 2. GitHub Actions starts `.github/workflows/deploy.yml`.
 3. `scripts/validate-games.py` checks every game folder. A problem stops the run with a readable message (see section K). **The live site stays exactly as it was.**
 4. `scripts/generate-game-index.py` writes `data/generated/games-index.json`.
-5. `scripts/build-site.py` copies only the needed files into `_site/` (no template, no scripts).
+5. `scripts/build-site.py` copies only the needed files into `_site/` (no template, no scripts) and also creates a plain web page for each game at `games/<id>/` plus `sitemap.xml` and `robots.txt`, so search engines can find every game.
 6. The site in `_site/` is deployed to GitHub Pages.
 
 The workflow only has the permissions it needs (read the repository; the deploy job may publish Pages).
@@ -133,5 +134,14 @@ When something is wrong, open the **Actions** tab, click the red run, click **bu
 
 You can also test on your own computer: `python3 scripts/validate-games.py`.
 
+## L. Categories, tags and filters
+- **Categories** live in `data/categories.json` (25 now, including Arcade, Shooter, Fighting, Sports, Sci-Fi, Survival, Roguelike, Tower Defense, Idle & Clicker, Music & Rhythm, Board & Card, Trivia & Word, Sandbox, Educational). To add one, add a line like `{"id": "metroidvania", "name": "Metroidvania"}` and use that exact name in a game's `category` list. An unknown category is shown as "Other" with a warning.
+- **Extra details per game (all optional):** `players`, `devices`, `price` and `tags`. The Discover page can filter by them. If you leave a detail empty, that game simply does not match that filter, so only fill what you know is true.
+- **Discover page options:** search (title, developer, category, tag, description), Category (with counts), Players, Device, Price, AI tool used, Availability, sorting (Newest, Hot & popular first, Recently played, Oldest, A–Z) and quick chips (Hot, Popular, Featured, Recently played).
+
+## M. Hot, Popular and Recently played
+- **Hot** and **Popular**: set `"hot": true` and/or `"popular": true` in a game's `game.json`. They appear as badges, as home page sections ("Hot games", "Popular games") and as filters. These are **your curated picks**. A static website cannot count visitors, so there are no automatic or invented numbers. Do not mark a game popular unless it truly is.
+- **Recently played:** when a visitor clicks **Play Game**, that game is remembered in *their own browser* (on that device only) and shown in a "Recently played" section on the home page and under the "Recently played" chip. Nothing is sent to any server, there is no account, and the visitor can press **Clear history** any time. A visitor who has never played anything sees no such section.
+
 ## Rules of this archive
-No invented screenshots, ratings, statistics, release dates, AI-model claims or developer details. Unknown means `null`.
+No invented screenshots, ratings, statistics, release dates, AI-model claims or developer details. Unknown means `null`. If the real creator is not known, set `"credited": false` in the developer block.

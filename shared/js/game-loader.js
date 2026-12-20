@@ -15,6 +15,10 @@
           g.categories = Array.isArray(g.categories) ? g.categories : [];
           g.aiTools = Array.isArray(g.aiTools) ? g.aiTools : [];
           g.screenshots = Array.isArray(g.screenshots) ? g.screenshots.filter(Boolean) : [];
+          g.tags = Array.isArray(g.tags) ? g.tags : [];
+          g.devices = Array.isArray(g.devices) ? g.devices : [];
+          g.players = g.players || null; g.price = g.price || null;
+          g.hot = g.hot === true; g.popular = g.popular === true;
           return g;
         });
         var s2 = {};
@@ -26,6 +30,13 @@
       });
     }
   };
+  VGA.labels = {
+    players: { single: 'Single-player', multiplayer: 'Multiplayer', both: 'Single-player & multiplayer' },
+    devices: { desktop: 'Desktop', mobile: 'Mobile', tablet: 'Tablet' },
+    price: { free: 'Free', paid: 'Paid', freemium: 'Free with paid extras' }
+  };
+  /* a developer is "credited" unless game.json says "credited": false (creator unknown) */
+  VGA.credited = function (d) { return !!d && d.credited !== false; };
   VGA.dev = function (id) { return VGA.data.developers.filter(function (d) { return d.id === id; })[0] || null; };
   VGA.devName = function (g) { var d = VGA.dev(g.developerId); return d ? d.name : 'Unknown developer'; };
   VGA.games = function (fn) { return VGA.data.games.filter(fn); };

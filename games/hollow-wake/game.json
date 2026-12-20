@@ -10,7 +10,8 @@
   ],
   "developer": {
     "id": "creator-not-credited",
-    "name": "Creator not credited"
+    "name": "Creator not credited",
+    "credited": false
   },
   "aiTools": [
     {
