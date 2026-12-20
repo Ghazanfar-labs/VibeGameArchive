@@ -3,3 +3,6 @@ Thumbs.db
 *.zip
 *.bak
 node_modules/
+/_site/
+scripts/__pycache__/
+*.pyc

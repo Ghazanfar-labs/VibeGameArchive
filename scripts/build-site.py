@@ -2,11 +2,13 @@
 """Copy only the files the live website needs into the _site/ folder (used by the deploy workflow).
 Leaves out GAME-TEMPLATE, scripts, READMEs, game.json files and the .github folder.
 Usage:  python3 scripts/build-site.py [output-folder]"""
+import json
 import shutil
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalog_lib import ROOT
+from catalog_lib import ROOT, build_catalog
+from game_pages import generate_pages
 
 SKIP_NAMES = {"README.md", "game.json", ".gitkeep", ".DS_Store", "Thumbs.db"}
 
@@ -20,6 +22,10 @@ def copy_tree(src, dst):
 
 
 def main():
+    catalog, report = build_catalog()
+    if report.errors:
+        report.print()
+        raise SystemExit("Invalid catalog")
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_site"
     if out.exists():
         shutil.rmtree(out)
@@ -30,7 +36,11 @@ def main():
         copy_tree(ROOT / d, out / d)
     (out / "data").mkdir()
     shutil.copy2(ROOT / "data" / "categories.json", out / "data" / "categories.json")
-    copy_tree(ROOT / "data" / "generated", out / "data" / "generated")
+    generated = out / "data" / "generated"
+    generated.mkdir()
+    (generated / "games-index.json").write_text(
+        json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    generate_pages(out, catalog)
     (out / ".nojekyll").write_text("")
     print(f"Site built in {out}")
 
