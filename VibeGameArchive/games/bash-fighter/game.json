@@ -1,0 +1,48 @@
+{
+  "aiTools": [
+    {
+      "name": "AI agent (John)",
+      "note": "creator-disclosed: most of the code and day-to-day development by an AI agent; specific model not stated by the creator",
+      "source": "https://bashfighter.itch.io/bash-fighter",
+      "verified": true
+    }
+  ],
+  "category": [
+    "Action",
+    "Platformer",
+    "Fighting"
+  ],
+  "controls": "Desktop: A/D (or W/S) to move, Space to jump, F to attack, G for special, Left Shift to shield; M shows the move list. Gamepad supported. On phones, on-screen touch stick and buttons.",
+  "coverImage": "cover.webp",
+  "dateAdded": "2026-12-19",
+  "description": "A free, open-source platform fighter for chaotic 20-player free-for-all matches in the browser. Join a lobby and you are dropped into a brawl where bots fill empty seats, damage makes fighters fly farther, and the arena boundary closes in as the match goes on. Modes rotate between Last Fighter Standing, Timed Brawl and Stocks, with eight fighters, six stages, items and hazards. The creator discloses that development, including most of the code, is done by an AI agent (John) working on the owner's behalf; the code is open source under AGPL-3.0.",
+  "developer": {
+    "bio": "Open-source game project. Day-to-day development is done by an AI agent (John) working on the owner's behalf, as disclosed by the project.",
+    "github": "https://github.com/Bash-Entertainment/bash-fighter",
+    "id": "bash-entertainment",
+    "name": "Bash Entertainment",
+    "otherLinks": [
+      {
+        "label": "itch.io page",
+        "url": "https://bashfighter.itch.io/bash-fighter"
+      }
+    ],
+    "profileImage": null,
+    "website": "https://bashfighter.com/",
+    "x": null
+  },
+  "featured": false,
+  "id": "bash-fighter",
+  "playUrl": "https://bashfighter.com/",
+  "projectUrl": "https://github.com/Bash-Entertainment/bash-fighter",
+  "releaseDate": null,
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
+  "shortDescription": "20 fighters, one shrinking arena — a free browser platform brawler built and run by an AI agent.",
+  "status": "playable",
+  "title": "Bash Fighter",
+  "price": "free"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ashen-vow",
+  "title": "Ashen Vow",
+  "description": "A Sekiro-inspired 3D browser game built from one prompt in Codex. Play as a shinobi, grapple across the rooftops of an ancient Japanese castle, then face Raizen, the Hollow Stag, in a two-phase boss fight. Rooftop route choices can affect the opening advantage in the duel.",
+  "shortDescription": "Grapple across a moonlit Japanese castle and challenge Raizen, the Hollow Stag.",
+  "category": [
+    "Action",
+    "Adventure"
+  ],
+  "developer": {
+    "id": "uncredited-creator",
+    "name": "Creator not credited",
+    "bio": "The source article does not identify an individual game creator. It is published by EvoLink Team Product Team; that publication credit is not being presented as the game's developer attribution.",
+    "profileImage": null,
+    "website": null,
+    "github": null,
+    "x": null,
+    "otherLinks": [
+      {
+        "label": "Source article",
+        "url": "https://evolink.ai/blog/gpt-6-3-astra-game"
+      }
+    ],
+    "credited": false
+  },
+  "aiTools": [
+    {
+      "name": "GPT-6.3 Astra",
+      "verified": true,
+      "note": "reported in the source article",
+      "source": "https://evolink.ai/blog/gpt-6-3-astra-game"
+    }
+  ],
+  "releaseDate": "2026-12-14",
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
+  "playUrl": "https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow.html",
+  "projectUrl": "https://evolink.ai/blog/gpt-6-3-astra-game",
+  "controls": "Use a browser with WebGL 2. Move with WASD; grapple with E; strike with J; tap K at the gold flash to deflect; dodge red sweeps with Shift; heal with R. Press P in midair for photo mode. On a phone, turn the device sideways for a wider view.",
+  "status": "playable",
+  "featured": false,
+  "dateAdded": "2026-12-16"
+}

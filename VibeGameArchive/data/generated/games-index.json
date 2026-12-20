@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "bash-fighter",
+      "title": "Bash Fighter",
+      "shortDescription": "20 fighters, one shrinking arena — a free browser platform brawler built and run by an AI agent.",
+      "description": "A free, open-source platform fighter for chaotic 20-player free-for-all matches in the browser. Join a lobby and you are dropped into a brawl where bots fill empty seats, damage makes fighters fly farther, and the arena boundary closes in as the match goes on. Modes rotate between Last Fighter Standing, Timed Brawl and Stocks, with eight fighters, six stages, items and hazards. The creator discloses that development, including most of the code, is done by an AI agent (John) working on the owner's behalf; the code is open source under AGPL-3.0.",
+      "categories": [
+        "Action",
+        "Platformer",
+        "Fighting"
+      ],
+      "developerId": "bash-entertainment",
+      "aiTools": [
+        {
+          "name": "AI agent (John)",
+          "verified": true,
+          "note": "creator-disclosed: most of the code and day-to-day development by an AI agent; specific model not stated by the creator",
+          "source": "https://bashfighter.itch.io/bash-fighter"
+        }
+      ],
+      "releaseDate": null,
+      "coverImage": "games/bash-fighter/cover.webp",
+      "screenshots": [
+        "games/bash-fighter/screenshots/screenshot-01.webp",
+        "games/bash-fighter/screenshots/screenshot-02.webp",
+        "games/bash-fighter/screenshots/screenshot-03.webp"
+      ],
+      "playUrl": "https://bashfighter.com/",
+      "projectUrl": "https://github.com/Bash-Entertainment/bash-fighter",
+      "controls": "Desktop: A/D (or W/S) to move, Space to jump, F to attack, G for special, Left Shift to shield; M shows the move list. Gamepad supported. On phones, on-screen touch stick and buttons.",
+      "status": "playable",
+      "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": "free",
+      "dateAdded": "2026-12-19"
+    },
+    {
+      "id": "doomscroll",
+      "title": "DOOMscroll",
+      "shortDescription": "Scroll to move, your weapon fires on its own — a cavern shooter lined with today's real headlines.",
+      "description": "A browser shooter you play by scrolling. Scroll or swipe to move deeper into a cavern while your weapon fires automatically, defeat monsters, collect health potions, and choose a weapon upgrade every 100 kills. Stone plaques on the walls carry that day's real New York Times headlines, and a wall of fire catches you if you stop scrolling for too long. Creator David Friedman says he built the game by vibe coding with GPT-5 after an earlier GPT-4 attempt failed.",
+      "categories": [
+        "Action",
+        "Shooter"
+      ],
+      "developerId": "david-friedman",
+      "aiTools": [
+        {
+          "name": "GPT-5",
+          "verified": true,
+          "note": "creator-stated",
+          "source": "https://ironicsans.ghost.io/doomscrolling-the-game/"
+        }
+      ],
+      "releaseDate": "2025-09-09",
+      "coverImage": "games/doomscroll/cover.webp",
+      "screenshots": [
+        "games/doomscroll/screenshots/screenshot-01.webp",
+        "games/doomscroll/screenshots/screenshot-02.webp",
+        "games/doomscroll/screenshots/screenshot-03.webp"
+      ],
+      "playUrl": "https://gisnep.com/doomscroll/",
+      "projectUrl": "https://ironicsans.ghost.io/doomscrolling-the-game/",
+      "controls": "Scroll (or swipe on mobile) to move deeper; your weapon fires automatically. Press P or tap the pause button to pause.",
+      "status": "playable",
+      "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
+      "dateAdded": "2026-12-18"
+    },
+    {
+      "id": "ashen-vow",
+      "title": "Ashen Vow",
+      "shortDescription": "Grapple across a moonlit Japanese castle and challenge Raizen, the Hollow Stag.",
+      "description": "A Sekiro-inspired 3D browser game built from one prompt in Codex. Play as a shinobi, grapple across the rooftops of an ancient Japanese castle, then face Raizen, the Hollow Stag, in a two-phase boss fight. Rooftop route choices can affect the opening advantage in the duel.",
+      "categories": [
+        "Action",
+        "Adventure"
+      ],
+      "developerId": "uncredited-creator",
+      "aiTools": [
+        {
+          "name": "GPT-6.3 Astra",
+          "verified": true,
+          "note": "reported in the source article",
+          "source": "https://evolink.ai/blog/gpt-6-3-astra-game"
+        }
+      ],
+      "releaseDate": "2026-12-14",
+      "coverImage": "games/ashen-vow/cover.webp",
+      "screenshots": [
+        "games/ashen-vow/screenshots/screenshot-01.webp",
+        "games/ashen-vow/screenshots/screenshot-02.webp",
+        "games/ashen-vow/screenshots/screenshot-03.webp"
+      ],
+      "playUrl": "https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow.html",
+      "projectUrl": "https://evolink.ai/blog/gpt-6-3-astra-game",
+      "controls": "Use a browser with WebGL 2. Move with WASD; grapple with E; strike with J; tap K at the gold flash to deflect; dodge red sweeps with Shift; heal with R. Press P in midair for photo mode. On a phone, turn the device sideways for a wider view.",
+      "status": "playable",
+      "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "id": "hollow-wake",
+      "title": "Hollow Wake",
+      "shortDescription": null,
+      "description": "A sci-fi survival horror browser game set aboard a derelict deep-salvage vessel. The listing describes it as a WebGPU and WebGL2 experience.",
+      "categories": [
+        "Action",
+        "Horror",
+        "Sci-Fi",
+        "Survival"
+      ],
+      "developerId": "creator-not-credited",
+      "aiTools": [
+        {
+          "name": "GPT-6.3 Astra",
+          "verified": false,
+          "note": "reported by listing; creator attribution not independently verified",
+          "source": "https://foundplay.io/lists/ai-showcase-browser-games"
+        }
+      ],
+      "releaseDate": "2026-12-16",
+      "coverImage": "games/hollow-wake/cover.webp",
+      "screenshots": [
+        "games/hollow-wake/screenshots/screenshot-01.webp",
+        "games/hollow-wake/screenshots/screenshot-02.webp",
+        "games/hollow-wake/screenshots/screenshot-03.webp"
+      ],
+      "playUrl": "https://hollow-wake.tokengremlin.chatgpt.site/",
+      "projectUrl": "https://foundplay.io/lists/ai-showcase-browser-games",
+      "controls": "Keyboard controls (specific key mapping not verified).",
+      "status": "playable",
+      "featured": false,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "id": "swing-city",
+      "title": "Swing City",
+      "shortDescription": null,
+      "description": "A browser-based 2.5D swinging game set in a painted city at sunset. Explore the city, swing between buildings, climb walls, dive through streets, and take on a time-trial race.",
+      "categories": [
+        "Action",
+        "Adventure"
+      ],
+      "developerId": "jake-fitzgerald",
+      "aiTools": [
+        {
+          "name": "GPT-6.3 Astra",
+          "verified": true,
+          "note": "creator-stated",
+          "source": "https://x.com/earthtojake"
+        }
+      ],
+      "releaseDate": null,
+      "coverImage": "games/swing-city/cover.webp",
+      "screenshots": [
+        "games/swing-city/screenshots/screenshot-01.webp",
+        "games/swing-city/screenshots/screenshot-02.webp",
+        "games/swing-city/screenshots/screenshot-03.webp"
+      ],
+      "playUrl": "https://swing.earthtojake.com/",
+      "projectUrl": "https://github.com/earthtojake/2.5d",
+      "controls": "Keyboard controls are shown in the game's pause menu.",
+      "status": "playable",
+      "featured": true,
+      "hot": false,
+      "popular": false,
+      "tags": [],
+      "players": null,
+      "devices": [],
+      "price": null,
+      "dateAdded": "2026-12-14"
+    }
+  ],
+  "developers": [
+    {
+      "id": "bash-entertainment",
+      "name": "Bash Entertainment",
+      "credited": true,
+      "bio": "Open-source game project. Day-to-day development is done by an AI agent (John) working on the owner's behalf, as disclosed by the project.",
+      "profileImage": null,
+      "website": "https://bashfighter.com/",
+      "github": "https://github.com/Bash-Entertainment/bash-fighter",
+      "x": null,
+      "otherLinks": [
+        {
+          "label": "itch.io page",
+          "url": "https://bashfighter.itch.io/bash-fighter"
+        }
+      ]
+    },
+    {
+      "id": "uncredited-creator",
+      "name": "Creator not credited",
+      "credited": false,
+      "bio": "The source article does not identify an individual game creator. It is published by EvoLink Team Product Team; that publication credit is not being presented as the game's developer attribution.",
+      "profileImage": null,
+      "website": null,
+      "github": null,
+      "x": null,
+      "otherLinks": [
+        {
+          "label": "Source article",
+          "url": "https://evolink.ai/blog/gpt-6-3-astra-game"
+        }
+      ]
+    },
+    {
+      "id": "creator-not-credited",
+      "name": "Creator not credited",
+      "credited": false,
+      "bio": "",
+      "profileImage": null,
+      "website": null,
+      "github": null,
+      "x": null,
+      "otherLinks": []
+    },
+    {
+      "id": "david-friedman",
+      "name": "David Friedman",
+      "credited": true,
+      "bio": "Writer of the Ironic Sans newsletter.",
+      "profileImage": null,
+      "website": "https://ironicsans.ghost.io/doomscrolling-the-game/",
+      "github": null,
+      "x": null,
+      "otherLinks": []
+    },
+    {
+      "id": "jake-fitzgerald",
+      "name": "Jake Fitzgerald",
+      "credited": true,
+      "bio": "",
+      "profileImage": null,
+      "website": "https://earthtojake.com/",
+      "github": "https://github.com/earthtojake",
+      "x": "https://x.com/earthtojake",
+      "otherLinks": []
+    }
+  ]
+}
