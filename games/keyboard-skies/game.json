@@ -1,0 +1,59 @@
+{
+  "id": "keyboard-skies",
+  "title": "Keyboard Skies",
+  "shortDescription": "A rabbit courier races across 15 floating keyboards, building speed with every step — free in the browser, no download.",
+  "description": "Keyboard Skies is a free browser game by Kevin Ngo: a rabbit courier races over 15 floating keyboards across three areas — Evergreen valley, Lantern city and Glacier crown. Every step builds speed, winged sparks add more, gold chevrons mark the last safe row before a gap, and each stage ends at a golden arch. Dodge chocolate blocks, clockwork wheels and striped rolls; every fifth stage has a guardian and a storm to outrun. Gate rewards buy upgrades, and stage select offers a race against a blue ghost of your best run. Built with GPT-6.3 Astra (creator-stated), with fal textures and ElevenLabs sound; source code is public under the MIT License. No download or sign-up; saves stay in the browser.",
+  "category": [
+    "Action",
+    "Platformer"
+  ],
+  "developer": {
+    "id": "kevin-ngo",
+    "name": "Kevin Ngo",
+    "bio": "Creator of Keyboard Skies, posted 11 December 2026; he built it with GPT-6.3 Astra, fal and ElevenLabs in about 2 hours 5 minutes and released the source under the MIT License.",
+    "profileImage": null,
+    "website": null,
+    "github": "https://github.com/kevintngo",
+    "x": "https://x.com/kevin_t_ngo",
+    "otherLinks": []
+  },
+  "aiTools": [
+    {
+      "name": "GPT-6.3 Astra",
+      "verified": true,
+      "note": "creator-stated: built with Astra 6.3 and fal in about 2h 5m; playable version in 25 minutes",
+      "source": "https://browsergaming.com/games/keyboard-skies/"
+    },
+    {
+      "name": "fal",
+      "verified": true,
+      "note": "creator-stated: textures (Nano Banana 3 maps) and ElevenLabs Sound Effects v3 via fal",
+      "source": "https://browsergaming.com/games/keyboard-skies/"
+    }
+  ],
+  "releaseDate": "2026-12",
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
+  "playUrl": "https://kevintngo.github.io/keyboard-skies/",
+  "projectUrl": "https://github.com/kevintngo/keyboard-skies",
+  "controls": "Keyboard: Arrow keys or W A S D run and steer, Space jump, hold Shift slow down, U upgrades, M sound, Escape or P pause / stage select. On phones: left touch stick to run and steer, tap Jump with the right thumb; portrait and landscape supported.",
+  "status": "playable",
+  "featured": false,
+  "dateAdded": "2026-12-23",
+  "tags": [
+    "3D",
+    "Runner",
+    "Rabbit",
+    "Keyboards"
+  ],
+  "players": "single",
+  "devices": [
+    "desktop",
+    "mobile"
+  ],
+  "price": "free"
+}
