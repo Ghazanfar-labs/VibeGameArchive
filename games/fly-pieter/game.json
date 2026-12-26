@@ -1,0 +1,48 @@
+{
+  "id": "fly-pieter",
+  "title": "fly.pieter.com",
+  "shortDescription": "Open the page and you are flying — Pieter Levels' free MMO flight sim, the game that made vibe coding famous, now in a 2.0 version credited to GPT-6.3 Astra.",
+  "description": "fly.pieter.com is a free multiplayer flight simulator that runs entirely in the browser with no download and no account: type an optional pilot name, join, pick a plane and take off into a shared sky over coast, towns and mountains. The current 2.0 version offers eight craft — Cessna 172, F-16, Cyberpink, A-10 Warthog, Alien Triangle, Apache, AA Tank and Airbus A320 — with throttle, pitch, bank and rudder controls, guns, nitro, camera views, a leaderboard and in-world sponsor billboards and blimps. Creator Pieter Levels (@levelsio) first built the game in February 2025 by prompting Cursor, an early famous example of vibe coding; the 2.0 start screen credits '@levelsio + GPT-6.3 Astra + ThreeJS' and calls it a 'fun free-to-play MMO flight sim, 100% made with AI'. Desktop keyboard and mouse; WebGL browser.",
+  "category": ["Simulation", "Action"],
+  "developer": {
+    "id": "pieter-levels",
+    "name": "Pieter Levels",
+    "bio": "Indie founder (@levelsio) behind Nomad List, Remote OK and Photo AI. He built fly.pieter.com in February 2025 by prompting Cursor with no prior game-development experience, then organised the Vibe Jam for AI-built browser games.",
+    "website": "https://pieter.com",
+    "github": null,
+    "x": "https://x.com/levelsio",
+    "profileImage": null,
+    "otherLinks": []
+  },
+  "aiTools": [
+    {
+      "name": "GPT-6.3 Astra",
+      "verified": true,
+      "note": "creator-credited on the game's own 2.0 start screen: 'by @levelsio + GPT-6.3 Astra + ThreeJS' and '100% made with AI' (checked live 26 Dec 2026)",
+      "source": "https://fly.pieter.com/"
+    },
+    {
+      "name": "Cursor",
+      "verified": true,
+      "note": "original February 2025 version: creator said he made it '100% with Cursor' in about three hours after asking it to 'make a 3d flying game in browser with skyscrapers'; reported by 404 Media on 5 Mar 2025",
+      "source": "https://vibegamedb.com/en/games/fly-pieter-com"
+    }
+  ],
+  "releaseDate": "2025-02-22",
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
+  "playUrl": "https://fly.pieter.com/",
+  "projectUrl": "https://fly.pieter.com/",
+  "controls": "Desktop keyboard and mouse. Hold W for speed/throttle up, S slow down/brake, Down arrow pull up, Up arrow nose down, Left/Right arrows bank, A/D rudder, Space fire, Shift nitro, V camera, F exit/parachute, Tab scores/leaderboard, N change plane, / controls overlay, M map, mouse look around.",
+  "status": "playable",
+  "featured": false,
+  "dateAdded": "2026-12-26",
+  "tags": ["3D", "Flight Simulator", "MMO", "Multiplayer", "Vibe Coding"],
+  "players": "multiplayer",
+  "devices": ["desktop"],
+  "price": "free"
+}
