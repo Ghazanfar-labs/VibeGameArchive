@@ -1,0 +1,41 @@
+{
+  "id": "deep-dive",
+  "title": "Deep dive",
+  "shortDescription": "Pilot a small yellow submarine down a dark ocean trench after five signals from a crew that has been gone for years.",
+  "description": "Deep dive is a short free submarine game that runs in the browser with no download and no account. Five signals are coming from the bottom of an ocean trench, and the crew that sent them has been gone for years. Point to steer, hold the mouse or W for thrust, Shift to boost and Space for sonar; on a phone, drag anywhere. A marker counts down the metres to the next signal, each signal plays a log from the lost crew, and the dive takes about four minutes. Something big is down there. Creator Tom Reilly (@tomreilly_ai) made it with Claude Opus 5.6 — his opus-demos repository, which holds the game's MIT-licensed source, describes the demos as made with Claude Opus 5.6, with everything drawn by code: no game engine, no 3D software, no AI images. It runs on Three.js and WebGL in desktop and mobile browsers.",
+  "category": ["Adventure", "Simulation"],
+  "developer": {
+    "id": "tom-reilly",
+    "name": "Tom Reilly",
+    "bio": "Maker (@tomreilly_ai) of the opus-demos collection: browser demos and games made with Claude Opus 5.6, each published with its source code and a prompt to rebuild it.",
+    "website": "https://tomreilly.dev",
+    "github": "https://github.com/thom-reilly",
+    "x": "https://x.com/tomreilly_ai",
+    "profileImage": null,
+    "otherLinks": []
+  },
+  "aiTools": [
+    {
+      "name": "Claude Opus 5.6",
+      "verified": true,
+      "note": "creator's own opus-demos repository README: 'Demos made with Claude Opus 5.6... Everything you see is drawn by code: no game engine, no 3D software, no AI images'; Deep dive is listed there with its source. BrowserGaming reports he asked Opus 5.6 for a browser game with AAA graphics and was piloting the submarine 36 minutes later (creator post 22 Dec 2026)",
+      "source": "https://github.com/thom-reilly/opus-demos"
+    }
+  ],
+  "releaseDate": "2026-12",
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp"
+  ],
+  "playUrl": "https://tomreilly.dev/deep-dive/",
+  "projectUrl": "https://github.com/thom-reilly/opus-demos/tree/main/submarine",
+  "controls": "Point to steer. Hold the mouse or W for thrust, Shift for boost, Space for sonar. On a phone, drag anywhere. Esc pauses.",
+  "status": "playable",
+  "featured": false,
+  "dateAdded": "2026-12-27",
+  "tags": ["3D", "Submarine", "Ocean", "Exploration", "Short Game"],
+  "players": "single",
+  "devices": ["desktop", "mobile"],
+  "price": "free"
+}
