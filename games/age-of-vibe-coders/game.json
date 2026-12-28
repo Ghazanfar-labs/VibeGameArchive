@@ -1,0 +1,56 @@
+{
+  "aiTools": [
+    {
+      "name": "GPT-6.3 Astra",
+      "note": "creator's own launch post (15 Dec 2026): 'weeks of not touching it. a few hours of gpt-6.3 astra. age of vibe coders, my first browser rts demo, is playable now.' BrowserGaming reports the November prototype was built with omp, Claude Opus 5.5, fal and three.js, and the demo followed on 15 Dec 2026 after a few hours with GPT-6.3 Astra",
+      "source": "https://browsergaming.com/games/age-of-vibe-coders/",
+      "verified": true
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "note": "BrowserGaming: the prototype shown in November 2026 was built with omp, Claude Opus 5.5, fal and three.js",
+      "source": "https://browsergaming.com/games/age-of-vibe-coders/",
+      "verified": true
+    }
+  ],
+  "category": [
+    "Strategy"
+  ],
+  "controls": "Mouse and keyboard. Click or drag a box to select, right-click to move or attack, A then click to fight along the way. Camera: scroll to zoom, pan with WASD, arrows or right drag, turn with Q/E. B builds, Space jumps to danger, F3 or Shift+P pauses.",
+  "coverImage": "cover.webp",
+  "dateAdded": "2026-12-28",
+  "description": "Age of Vibe Coders is a free single-player real-time strategy demo that runs in the browser with no download and no account. Lead the Franks or the English on one of two maps: a match starts with a settlers' wagon and five minutes to choose a site, workers build your town hall and gather food, wood, stone, iron and gold, and you raise houses and palisades and train troops on foot and horseback. You win by destroying the rival hall and stopping your opponent from rebuilding; a quick start drops you into a Frankish village about a minute before an English raid. It is played with mouse and keyboard, the clock can pause or run at half or double speed, and a match can be saved or replayed. Creator Linus Konetschnig (@Linus_K_AI) calls it his first browser RTS demo, playable after a few hours with GPT-6.3 Astra; the earlier prototype was built with Claude Opus 5.5, fal and three.js. It runs on Three.js and WebGL 2.",
+  "developer": {
+    "bio": "Maker (@Linus_K_AI) of Age of Vibe Coders, his first browser real-time strategy demo, built with GPT-6.3 Astra after an earlier prototype with Claude Opus 5.5, fal and three.js.",
+    "github": null,
+    "id": "linus-konetschnig",
+    "name": "Linus Konetschnig",
+    "otherLinks": [],
+    "profileImage": null,
+    "website": null,
+    "x": "https://x.com/Linus_K_AI"
+  },
+  "devices": [
+    "desktop"
+  ],
+  "featured": false,
+  "id": "age-of-vibe-coders",
+  "playUrl": "https://linuskon.github.io/earthworks-rts/",
+  "players": "single",
+  "price": "free",
+  "projectUrl": "https://browsergaming.com/games/age-of-vibe-coders/",
+  "releaseDate": "2026-12-15",
+  "screenshots": [
+    "screenshots/screenshot-01.webp"
+  ],
+  "shortDescription": "Found a medieval town from a settlers' wagon, lead the Franks or the English, and bring down the rival hall in this browser real-time strategy demo.",
+  "status": "playable",
+  "tags": [
+    "RTS",
+    "Medieval",
+    "Town Building",
+    "Demo",
+    "3D"
+  ],
+  "title": "Age of Vibe Coders"
+}
