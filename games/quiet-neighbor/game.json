@@ -1,0 +1,53 @@
+{
+  "id": "quiet-neighbor",
+  "title": "Quiet, Neighbor!",
+  "shortDescription": "One button, one life: sneak up on the neighbor drilling at 7 a.m. and ruin his morning — free in the browser.",
+  "description": "Quiet, Neighbor! is a free one-button browser game by Alex Vent. It is 7 a.m. and the neighbor is drilling into the wall again; you are the hairy little house spirit on the floor behind him. Hold the button to run while the drill roars and let go the moment it stops, because then he looks around — if he sees you move, he throws a slipper and the run starts over. Steal a slipper on the way for one free mistake, pull the plug at the wall, then glue his drill and saw through a leg of his stool while he checks the socket, and watch the prank play out. A clock runs from the start, your best time is kept, and a finished run can join a world ranking under a nickname. The game is in six languages, English among them, and plays with mouse, space bar or touchscreen. Creator Alex Vent, who says he is not a developer and was just vibe coding on a $20 subscription, had Claude Opus 5.6 write the code; the neighbor, room and spirit were made in Blender and the sounds in Earshot, drawn on a 2D canvas in one page of about 6 MB. No account or download.",
+  "category": [
+    "Action",
+    "Casual"
+  ],
+  "developer": {
+    "id": "alex-vent",
+    "name": "Alex Vent",
+    "bio": "Maker (@AlesInform) of Quiet, Neighbor!, a one-button prank game vibe coded with Claude Opus 5.6.",
+    "website": "https://chayalex1.github.io/quiet-neighbor/",
+    "github": null,
+    "x": "https://x.com/AlesInform",
+    "profileImage": null,
+    "otherLinks": []
+  },
+  "aiTools": [
+    {
+      "name": "Claude Opus 5.6",
+      "verified": true,
+      "note": "creator Alex Vent: 'I'm not even a dev, I was just chilling and vibe coding' on a $20 subscription; Claude Opus 5.6 wrote the code, Blender made the neighbor/room/spirit, Earshot the sounds (creator launch post and tools reply, 29 Dec 2026, via BrowserGaming)",
+      "source": "https://browsergaming.com/games/quiet-neighbor/"
+    }
+  ],
+  "releaseDate": "2026-12-29",
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
+  "playUrl": "https://chayalex1.github.io/quiet-neighbor/",
+  "projectUrl": "https://browsergaming.com/games/quiet-neighbor/",
+  "controls": "One button: hold mouse, space bar or touchscreen to run while the drill roars, let go when it stops so he does not see you move. Same hold action glues the drill and saws the stool leg later in the run.",
+  "status": "playable",
+  "featured": false,
+  "tags": [
+    "One Button",
+    "Comedy",
+    "Stealth",
+    "Short Game"
+  ],
+  "players": "single",
+  "devices": [
+    "desktop",
+    "mobile"
+  ],
+  "price": "free",
+  "dateAdded": "2026-12-30"
+}
