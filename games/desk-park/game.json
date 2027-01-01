@@ -1,0 +1,66 @@
+{
+  "id": "desk-park",
+  "title": "Desk Park",
+  "shortDescription": "Ride a fingerboard with two fingers round a skate park built on a desk — free in the browser, phone or desktop.",
+  "description": "Desk Park is a free fingerboard game by Zach Miller. One realistic hand rides a small board round a skate park spread over a desk, a low table and a window sill, grinding rails and ledges, flipping the board and stringing tricks into combos. There are 24 goals to pick from, three looks for the park (Daytime, Night and Skate video), nine decks to earn, five original songs, and replays of your last and best combo that can be saved as video. Creator Zach Miller built it with Claude Fable 5.2 and Claude Opus 5.5 in Claude Code over about 29 hours, with sound effects and songs from ElevenLabs; his build notes, the exact prompts and the source code are public under the MIT license. It draws with WebGL 2 and three.js, first load about 14 MB, and plays on a desktop keyboard or a phone held sideways. No account or download.",
+  "category": [
+    "Sports",
+    "Arcade"
+  ],
+  "developer": {
+    "id": "zach-miller",
+    "name": "Zach Miller",
+    "bio": "Maker (@ZryMiller, millZach on GitHub) of Desk Park and other AI-built browser games and demos.",
+    "website": "https://millzach.github.io/agent-demos/",
+    "github": "https://github.com/millZach",
+    "x": "https://x.com/ZryMiller",
+    "profileImage": null,
+    "otherLinks": []
+  },
+  "aiTools": [
+    {
+      "name": "Claude Fable 5.2",
+      "verified": true,
+      "note": "creator build notes: Fable 5.2 led the first stage (hand, board, first park, controls) in Claude Code",
+      "source": "https://github.com/millZach/agent-demos/blob/main/prompts/desk-park/generations/claude-opus-5-5-claude-code/NOTES.md"
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "verified": true,
+      "note": "creator build notes: Opus 5.5 led from the new looks onward (bigger park, music, goals, replays) in Claude Code; about 29 hours total",
+      "source": "https://github.com/millZach/agent-demos/blob/main/prompts/desk-park/generations/claude-opus-5-5-claude-code/NOTES.md"
+    },
+    {
+      "name": "ElevenLabs",
+      "verified": true,
+      "note": "creator build notes: sound effects and five original songs from ElevenLabs / ElevenLabs Music",
+      "source": "https://github.com/millZach/agent-demos/blob/main/prompts/desk-park/generations/claude-opus-5-5-claude-code/NOTES.md"
+    }
+  ],
+  "releaseDate": "2026-12",
+  "coverImage": "cover.webp",
+  "screenshots": [
+    "screenshots/screenshot-01.webp",
+    "screenshots/screenshot-02.webp",
+    "screenshots/screenshot-03.webp"
+  ],
+  "playUrl": "https://millzach.github.io/agent-demos/desk-park/",
+  "projectUrl": "https://github.com/millZach/agent-demos/tree/main/prompts/desk-park",
+  "controls": "Desktop keyboard: W rolls, A/D steer, S slows, tap Space for an ollie, hold Space near a rail or ledge to grind, F kickflip, G heelflip, V shove-it, R 360 flip; keep the balance ball centred with A/D on a rail. Phone held sideways: left thumb rolls and steers, right thumb does tricks.",
+  "status": "playable",
+  "featured": false,
+  "tags": [
+    "Fingerboard",
+    "Skateboarding",
+    "3D",
+    "Tricks",
+    "Goals"
+  ],
+  "players": "single",
+  "devices": [
+    "desktop",
+    "mobile"
+  ],
+  "price": "free",
+  "dateAdded": "2026-12-31"
+}
